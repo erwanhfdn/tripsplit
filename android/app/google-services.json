@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "12731109256",
+    "project_id": "tripsplit-d2f5f",
+    "storage_bucket": "tripsplit-d2f5f.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:12731109256:android:cc412b59f93886ed64743d",
+        "android_client_info": {
+          "package_name": "com.example.tripsplit"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyARNLyF77Jt0vmEOu2SE8htPzOmCcDrb9E"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
